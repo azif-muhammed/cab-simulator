@@ -18,4 +18,10 @@ public class minimapcam : MonoBehaviour
           0f
       );
     }
+    
+    void Start()
+    {
+        taxi = gamemaanager.instance.currennttaxi.transform;
+        Debug.Log("Taxi = " + taxi.name);
+    }
 }

@@ -6,10 +6,20 @@ public class traffic : MonoBehaviour
     public float speed = 10f;
     public float turnSpeed = 5f;
     public float detectionDistance = 10f;
+    public float detectionRadius = 1f;
+    public LayerMask vehicleLayer;
     private int currentWaypoint = 0;
+    public bool stopVehicle;
+
+    private bool isHonking = false;
+
 
     void Update()
     {
+        if (stopVehicle)
+        {
+            return;
+        }
         Transform target = waypoints[currentWaypoint];
        /* Debug.Log(
       "Current: " + currentWaypoint +
@@ -22,19 +32,27 @@ public class traffic : MonoBehaviour
         Vector3 rayStart = transform.position + Vector3.up * 0.5f;
 
         if (Physics.Raycast(rayStart, transform.forward, out hit, detectionDistance))
+           /* if (Physics.SphereCast(rayStart, detectionRadius, transform.forward, out hit, detectionDistance, vehicleLayer))*/
         {
-            Debug.DrawRay(rayStart, transform.forward * detectionDistance, Color.red);
+               
+                Debug.DrawRay(rayStart, transform.forward * detectionDistance, Color.red);
 
-            if (hit.collider.CompareTag("Vehicle")||hit.collider.CompareTag("taxi"))
-            {
-                // Stop the vehicle
+                if (hit.collider.CompareTag("Vehicle") || hit.collider.CompareTag("taxi"))
+                {
+                if (!isHonking && hit.collider.CompareTag("taxi"))
+                {
+                    gamemaanager.instance.source.PlayOneShot(gamemaanager.instance.hornsound);
+                    isHonking = true;
+                }
+
                 return;
             }
         }
-        else
-        {
+            else
+            {
+            isHonking = false;
             Debug.DrawRay(rayStart, transform.forward * detectionDistance, Color.green);
-        }
+            }
 
         Vector3 direction = (target.position - transform.position).normalized;
 
@@ -56,6 +74,30 @@ public class traffic : MonoBehaviour
            /* Debug.Log("Now going to waypoint index: " + currentWaypoint);*/
             if (currentWaypoint >= waypoints.Length)
                 currentWaypoint = 0;
+        }
+    }
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.yellow;
+
+        Vector3 rayStart = transform.position + Vector3.up * 0.5f;
+
+        Gizmos.DrawWireSphere(rayStart, detectionRadius);
+        Gizmos.DrawWireSphere(rayStart + transform.forward * detectionDistance, detectionRadius);
+        Gizmos.DrawLine(rayStart, rayStart + transform.forward * detectionDistance);
+    }
+    public void OnTriggerEnter(Collider other)
+    {
+        if (other.CompareTag("taxi"))
+        {
+            stopVehicle = true;
+        }
+    }
+    private void OnTriggerExit(Collider other)
+    {
+        if (other.CompareTag("taxi"))
+        {
+            stopVehicle = false;
         }
     }
 }

@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Vehicle
   - taxi
+  - fuel
   layers:
   - Default
   - TransparentFX
