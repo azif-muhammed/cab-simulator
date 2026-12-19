@@ -6,7 +6,7 @@ public class auiommanaager : MonoBehaviour
 {
     public static auiommanaager am;
     public AudioSource bgmSource;
-    public AudioClip bgmClip,gamebgm,mouseclicksound,moneybggm;
+    public AudioClip bgmClip,gamebgm,mouseclicksound,moneybggm,rewardclaim;
     private void Awake()
     {
         if(am == null)

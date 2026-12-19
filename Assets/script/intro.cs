@@ -145,6 +145,7 @@ public class intro : MonoBehaviour
             PlayerPrefs.SetInt("fuelpowerups", fuelpowerups);
         }
 
+
         // Move to next day
        
         PlayerPrefs.SetFloat("Money", money);
@@ -176,6 +177,7 @@ public class intro : MonoBehaviour
         updateUI();
 
         Debug.Log("Reward claimed. Next Day = " + (currentDay + 1));
+        auiommanaager.am.bgmSource.PlayOneShot(auiommanaager.am.rewardclaim);
     }
     // Update is called once per frame
     void Update()

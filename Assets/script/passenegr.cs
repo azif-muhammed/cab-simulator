@@ -124,6 +124,7 @@ public class passenegr : MonoBehaviour
             mmd.destination = gm.currentDrop;
             Debug.Log("Minimap changed to: " + gm.currentDrop.name);
             gamemaanager.instance.timerRunning = true;
+            gamemaanager.instance.arrrowmark.SetActive(false);
             transform.gameObject.SetActive(false);
         }
     }

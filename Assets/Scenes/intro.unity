@@ -969,7 +969,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 903.4, y: 447.3}
+  m_AnchoredPosition: {x: 966, y: 423}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &238414215
@@ -1964,7 +1964,8 @@ MonoBehaviour:
   bgmClip: {fileID: 8300000, guid: 3532d4951bc91a24b844dca02ecb2630, type: 3}
   gamebgm: {fileID: 8300000, guid: 9877f66f1e386ff41b9e80b678111b81, type: 3}
   mouseclicksound: {fileID: 8300000, guid: 1ea7534dfec08ac49bc058863040a212, type: 3}
-  moneybggm: {fileID: 0}
+  moneybggm: {fileID: 8300000, guid: dcff97c0ce4bafa40a9059631ff2ccdf, type: 3}
+  rewardclaim: {fileID: 8300000, guid: da8a4ee0b7b83304798dfc45fecac50f, type: 3}
 --- !u!82 &470138637
 AudioSource:
   m_ObjectHideFlags: 0

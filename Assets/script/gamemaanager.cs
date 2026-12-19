@@ -44,6 +44,7 @@ public class gamemaanager : MonoBehaviour
     public AudioSource source;
     public AudioClip acceptridesound, rejectridesound, faresound,generateridesound,moneyspendsound,ridepanelsound,hornsound,horn;
     private bool taxiButtonsWired = false;
+    public GameObject arrrowmark;
 
     void Awake()
     {
@@ -151,6 +152,8 @@ public class gamemaanager : MonoBehaviour
         isTrip = true;
         int randomindex = Random.Range(0, passenger.Length);
         currentpassengeer = Instantiate(passenger[randomindex], currentPickup.position, currentPickup.rotation);
+        arrrowmark.SetActive(true);
+        arrrowmark.transform.position =currentpassengeer.transform.position + Vector3.up * 3f;
         destinationMarker.transform.position = currentDrop.position;
         destinationMarker.SetActive(true);
         accept.SetActive(false);

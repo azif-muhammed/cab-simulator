@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "D:\\GD projects\\cab simulator\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|d:\\gd projects\\cab simulator\\assets\\script\\gamemaanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamemaanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\locations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\locations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\carsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\carsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\garage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\garage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\intro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\intro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\import\\asset store\\prometeo - car controller\\scripts\\prometeocarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\import\\asset store\\prometeo - car controller\\scripts\\prometeocarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|d:\\gd projects\\cab simulator\\assets\\script\\gamemaanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamemaanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\import\\asset store\\prometeo - car controller\\scripts\\prometeotouchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\import\\asset store\\prometeo - car controller\\scripts\\prometeotouchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\passenegr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -19,24 +39,12 @@
       "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\auiommanaager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\locations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\locations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\intro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\intro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\fuelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\fuelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\carsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\carsound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\traffic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -47,16 +55,8 @@
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\garage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\garage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\minimapdestnation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\minimapdestnation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\import\\asset store\\prometeo - car controller\\scripts\\prometeotouchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|solutionrelative:assets\\import\\asset store\\prometeo - car controller\\scripts\\prometeotouchinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{00E8EC06-2F46-3CFB-DE07-B22B07048C0B}|Assembly-CSharp.csproj|D:\\GD projects\\cab simulator\\assets\\script\\minimapcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -110,86 +110,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "passenegr.cs",
-              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\passenegr.cs",
-              "RelativeDocumentMoniker": "Assets\\script\\passenegr.cs",
-              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\passenegr.cs",
-              "RelativeToolTip": "Assets\\script\\passenegr.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAzwFkAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-22T08:16:30.492Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "auiommanaager.cs",
-              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\auiommanaager.cs",
-              "RelativeDocumentMoniker": "Assets\\script\\auiommanaager.cs",
-              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\auiommanaager.cs",
-              "RelativeToolTip": "Assets\\script\\auiommanaager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-07T05:22:13.819Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "gamemaanager.cs",
-              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\gamemaanager.cs",
-              "RelativeDocumentMoniker": "Assets\\script\\gamemaanager.cs",
-              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\gamemaanager.cs",
-              "RelativeToolTip": "Assets\\script\\gamemaanager.cs",
-              "ViewState": "AgIAADkAAAAAAAAAAAAYwJcAAABuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-21T10:23:24.406Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "settings.cs",
-              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\settings.cs",
-              "RelativeDocumentMoniker": "Assets\\script\\settings.cs",
-              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\settings.cs",
-              "RelativeToolTip": "Assets\\script\\settings.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-12T08:54:02.282Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Button.cs",
-              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
-              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
-              "ToolTip": "D:\\GD projects\\cab simulator\\Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
-              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAowEYAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-14T10:49:47.349Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "minimapdestnation.cs",
-              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\minimapdestnation.cs",
-              "RelativeDocumentMoniker": "Assets\\script\\minimapdestnation.cs",
-              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\minimapdestnation.cs",
-              "RelativeToolTip": "Assets\\script\\minimapdestnation.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAwBIAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-24T05:22:19.368Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 9,
               "Title": "fuelmanager.cs",
               "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\fuelmanager.cs",
               "RelativeDocumentMoniker": "Assets\\script\\fuelmanager.cs",
@@ -201,7 +126,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 3,
               "Title": "garage.cs",
               "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\garage.cs",
               "RelativeDocumentMoniker": "Assets\\script\\garage.cs",
@@ -209,11 +134,12 @@
               "RelativeToolTip": "Assets\\script\\garage.cs",
               "ViewState": "AgIAAG0AAAAAAAAAAAAwwIUAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-03T05:32:05.435Z"
+              "WhenOpened": "2026-08-03T05:32:05.435Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 2,
               "Title": "carsound.cs",
               "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\carsound.cs",
               "RelativeDocumentMoniker": "Assets\\script\\carsound.cs",
@@ -221,37 +147,73 @@
               "RelativeToolTip": "Assets\\script\\carsound.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAAwB8AAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-07T08:38:36.293Z"
+              "WhenOpened": "2026-08-07T08:38:36.293Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "locations.cs",
               "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\locations.cs",
               "RelativeDocumentMoniker": "Assets\\script\\locations.cs",
               "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\locations.cs",
               "RelativeToolTip": "Assets\\script\\locations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAA4AAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwGwAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-24T09:59:28.481Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "PrometeoCarController.cs",
               "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoCarController.cs",
               "RelativeDocumentMoniker": "Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoCarController.cs",
               "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoCarController.cs",
               "RelativeToolTip": "Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoCarController.cs",
-              "ViewState": "AgIAAAADAAAAAAAAAAAcwCEDAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAGgEAAAAAAAAAAAcwIkEAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-14T08:54:28.766Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-14T08:54:28.766Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
+              "Title": "PrometeoTouchInput.cs",
+              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
+              "RelativeDocumentMoniker": "Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
+              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
+              "RelativeToolTip": "Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T05:52:08.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "auiommanaager.cs",
+              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\auiommanaager.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\auiommanaager.cs",
+              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\auiommanaager.cs",
+              "RelativeToolTip": "Assets\\script\\auiommanaager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T05:22:13.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "passenegr.cs",
+              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\passenegr.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\passenegr.cs",
+              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\passenegr.cs",
+              "RelativeToolTip": "Assets\\script\\passenegr.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwFkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T08:16:30.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "intro.cs",
               "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\intro.cs",
               "RelativeDocumentMoniker": "Assets\\script\\intro.cs",
@@ -259,11 +221,61 @@
               "RelativeToolTip": "Assets\\script\\intro.cs",
               "ViewState": "AgIAAHkAAAAAAAAAAAAAwIsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-05T10:40:25.235Z"
+              "WhenOpened": "2026-08-05T10:40:25.235Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 0,
+              "Title": "gamemaanager.cs",
+              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\gamemaanager.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\gamemaanager.cs",
+              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\gamemaanager.cs",
+              "RelativeToolTip": "Assets\\script\\gamemaanager.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAYwJsAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T10:23:24.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "minimapdestnation.cs",
+              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\minimapdestnation.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\minimapdestnation.cs",
+              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\minimapdestnation.cs",
+              "RelativeToolTip": "Assets\\script\\minimapdestnation.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:22:19.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Button.cs",
+              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
+              "ToolTip": "D:\\GD projects\\cab simulator\\Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui@4f9b15fd1386\\Runtime\\UGUI\\UI\\Core\\Button.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowEYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-14T10:49:47.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "settings.cs",
+              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\settings.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\settings.cs",
+              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\script\\settings.cs",
+              "RelativeToolTip": "Assets\\script\\settings.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-12T08:54:02.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "traffic.cs",
               "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\script\\traffic.cs",
               "RelativeDocumentMoniker": "Assets\\script\\traffic.cs",
@@ -296,18 +308,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-21T09:43:50.954Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "PrometeoTouchInput.cs",
-              "DocumentMoniker": "D:\\GD projects\\cab simulator\\Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
-              "RelativeDocumentMoniker": "Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
-              "ToolTip": "D:\\GD projects\\cab simulator\\Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
-              "RelativeToolTip": "Assets\\import\\asset store\\PROMETEO - Car Controller\\Scripts\\PrometeoTouchInput.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-10T05:52:08.132Z"
             },
             {
               "$type": "Document",
